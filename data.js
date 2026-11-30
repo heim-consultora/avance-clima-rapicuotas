@@ -1,9 +1,9 @@
 // Generado automáticamente por scripts/actualizar.py — no editar a mano.
 window.TABLERO = {
- "generado": "2026-11-30T09:10",
- "ultimaRespuesta": "2026-11-30T08:52",
+ "generado": "2026-11-30T11:10",
+ "ultimaRespuesta": "2026-11-30T10:52",
  "fuente": "SurveyMonkey (automático)",
- "total": 135,
+ "total": 139,
  "porDia": [
   {
    "fecha": "2026-11-24",
@@ -27,13 +27,13 @@ window.TABLERO = {
   },
   {
    "fecha": "2026-11-30",
-   "n": 1
+   "n": 5
   }
  ],
  "region": [
   {
    "nombre": "La Plata y alrededores",
-   "n": 56
+   "n": 57
   },
   {
    "nombre": "Norte",
@@ -49,21 +49,21 @@ window.TABLERO = {
   },
   {
    "nombre": "Buenos Aires Interior",
-   "n": 11
+   "n": 13
   },
   {
    "nombre": "Sur",
-   "n": 7
+   "n": 8
   }
  ],
  "antiguedad": [
   {
    "nombre": "Menos de cinco años",
-   "n": 57
+   "n": 59
   },
   {
    "nombre": "Cinco años o más",
-   "n": 78
+   "n": 80
   }
  ]
 };

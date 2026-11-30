@@ -12,18 +12,18 @@ window.CONFIG = {
   fechaCierre: "2026-12-11",     // cierre del campo → activa el ritmo diario necesario
 
   // Dotación (personas invitadas a responder)
-  dotacionTotal: 400,
-  dotacionConfirmada: false,    // true cuando RapiCuotas confirme el número
+  dotacionTotal: 321,
+  dotacionConfirmada: true,     // true cuando RapiCuotas confirme el número
 
   // Dotación por región: completar para ver la tasa de respuesta de cada una.
   // Los nombres tienen que coincidir con las opciones de la encuesta.
   dotacionPorRegion: {
-    "La Plata y alrededores": null,
-    "Buenos Aires Interior": null,
-    "Norte": null,
-    "Litoral": null,
-    "Cuyo y Centro": null,
-    "Sur": null
+    "La Plata y alrededores": 127,
+    "Buenos Aires Interior": 23,
+    "Norte": 51,
+    "Litoral": 55,
+    "Cuyo y Centro": 37,
+    "Sur": 28
   },
 
   // Meta de participación (% sobre la dotación).

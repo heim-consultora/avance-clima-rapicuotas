@@ -1,9 +1,9 @@
 // Generado automáticamente por scripts/actualizar.py — no editar a mano.
 window.TABLERO = {
- "generado": "2026-11-30T22:09",
- "ultimaRespuesta": "2026-11-30T21:31",
+ "generado": "2026-12-01T12:10",
+ "ultimaRespuesta": "2026-12-01T11:28",
  "fuente": "SurveyMonkey (automático)",
- "total": 148,
+ "total": 178,
  "porDia": [
   {
    "fecha": "2026-11-24",
@@ -28,42 +28,46 @@ window.TABLERO = {
   {
    "fecha": "2026-11-30",
    "n": 14
+  },
+  {
+   "fecha": "2026-12-01",
+   "n": 30
   }
  ],
  "region": [
   {
    "nombre": "La Plata y alrededores",
-   "n": 63
+   "n": 65
   },
   {
    "nombre": "Norte",
-   "n": 29
+   "n": 37
   },
   {
    "nombre": "Litoral",
-   "n": 19
-  },
-  {
-   "nombre": "Cuyo y Centro",
-   "n": 13
-  },
-  {
-   "nombre": "Buenos Aires Interior",
-   "n": 13
+   "n": 24
   },
   {
    "nombre": "Sur",
-   "n": 11
+   "n": 19
+  },
+  {
+   "nombre": "Buenos Aires Interior",
+   "n": 17
+  },
+  {
+   "nombre": "Cuyo y Centro",
+   "n": 16
   }
  ],
  "antiguedad": [
   {
    "nombre": "Menos de cinco años",
-   "n": 60
+   "n": 76
   },
   {
    "nombre": "Cinco años o más",
-   "n": 88
+   "n": 102
   }
  ]
 };
